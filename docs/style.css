@@ -1,0 +1,8 @@
+@font-face {
+  font-family: "Karmina";
+  src: url("assets/Karmina_Regular.otf") format("opentype");
+}
+
+.sc {
+  font-variant: small-caps;
+}

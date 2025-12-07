@@ -1,0 +1,14 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 91dddac7-93ef-4e6e-af70-8dc16955d460
+  title: "Ethnic Boundary Making"
+  bibliography: "Ethnic_Boundary_Making.bib"
+  github: jpowerj/ethnic-boundary-making
+  toc:
+    - file: 02-herder.md
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png

@@ -1,0 +1,34 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "Ethnic Boundary Making: Annotated"
+  author: "Andreas Wimmer"
+  date: "2013"
+  chapters:
+    - index.qmd
+    - part: "2 Herder's Heritage"
+      contents:
+        - 02-01-herder.qmd
+        - 02-02-group-formation.qmd
+        - 02-03-mechanisms.qmd
+        - 02-04-de-ethnicizing.qmd
+    - part: "3 Strategies and Means"
+      contents:
+        - 03-01-advancing-agenda.qmd
+
+bibliography: Ethnic_Boundary_Making.bib
+number-sections: false
+
+format:
+  html:
+    mainfont: "Karmina"
+    css: "/style.css"
+    theme:
+      light: default
+      dark: darkly
+  # pdf:
+  #   documentclass: scrreprt
+  # epub:
+  #   cover-image: cover.png
